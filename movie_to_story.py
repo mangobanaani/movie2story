@@ -11,7 +11,7 @@ Designed for blind and visually impaired users to experience movies
 through rich textual descriptions.
 
 Author: AI Assistant
-License: MIT
+License: GPLv3
 """
 
 import os

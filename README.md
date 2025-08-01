@@ -273,7 +273,7 @@ For accessibility feedback, feature requests, or technical support, please open 
 
 ## License
 
-MIT License - Feel free to use, modify, and distribute for accessibility purposes.
+GPLv3 License - This project is licensed under the GNU General Public License v3.0. Feel free to use, modify, and distribute for accessibility purposes under the terms of the GPL.
 
 ---
 
