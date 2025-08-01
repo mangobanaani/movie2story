@@ -1,0 +1,20 @@
+# Core AI dependencies
+torch>=2.0.0
+transformers>=4.54.1
+qwen-vl-utils
+
+# Audio processing
+openai-whisper
+ffmpeg-python
+
+# Image and video processing
+opencv-python
+Pillow
+
+# Data processing (fix NumPy compatibility issue)
+numpy<2.0.0
+pandas
+
+# Development tools
+jupyter
+ipykernel

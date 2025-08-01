@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  movie-to-story:
+    build: .
+    container_name: movie-to-story-converter
+    volumes:
+      # Mount your video files directory
+      - ./videos:/app/videos
+      # Mount output directory for stories
+      - ./stories:/app/stories
+      # Mount cache for AI models
+      - ./cache:/app/cache
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TRANSFORMERS_CACHE=/app/cache
+      - HF_HOME=/app/cache
+    # Override default command to keep container running
+    command: tail -f /dev/null
+    # Uncomment below to process a specific video on startup
+    # command: python movie_to_story.py /app/videos/your_movie.mp4 -o /app/stories/story.md
+
+# Example usage:
+# 1. Create directories: mkdir -p videos stories cache
+# 2. Place your video in ./videos/
+# 3. Run: docker-compose up -d
+# 4. Execute: docker-compose exec movie-to-story python movie_to_story.py /app/videos/your_movie.mp4 -o /app/stories/story.md
+# 5. Check output in ./stories/

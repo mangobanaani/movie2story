@@ -1,0 +1,54 @@
+[tool.poetry]
+name = "movie-scene-analysis"
+version = "0.1.0"
+description = "Movie scene analysis using Qwen2.5-VL for keyframe extraction and AI-powered scene description"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+# Core ML dependencies with stable versions
+transformers = "4.47.0"  # Specific stable version
+tokenizers = "0.21.0"  # Specific compatible version  
+accelerate = "^1.0.0"
+torch = "^2.4.0"
+torchvision = "^0.19.0"
+
+# Video processing
+opencv-python = "^4.8.0"
+pillow = "^10.0.0"
+
+# Qwen2.5-VL specific utilities
+qwen-vl-utils = "^0.0.8"
+
+# Data handling and visualization with stable versions
+numpy = "1.24.4"  # Stable version to avoid conflicts
+matplotlib = "3.7.5"  # Stable version
+
+# Jupyter notebook support
+jupyter = "^1.0.0"
+ipykernel = "^6.25.0"
+
+# Optional: Flash Attention for better performance
+flash-attn = {version = "^2.0.0", optional = true}
+
+[tool.poetry.extras]
+flash-attention = ["flash-attn"]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+black = "^23.0.0"
+isort = "^5.12.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+
+[tool.isort]
+profile = "black"
+line_length = 88
