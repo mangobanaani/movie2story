@@ -5,7 +5,7 @@
 
 set -e
 
-echo "🎬 Movie to Story Converter Setup"
+echo "Movie to Story Converter Setup"
 echo "================================="
 echo
 
@@ -16,7 +16,7 @@ if ! command -v python3 &> /dev/null; then
     exit 1
 fi
 
-echo "✅ Python 3 found: $(python3 --version)"
+echo "Python 3 found: $(python3 --version)"
 
 # Check if FFmpeg is available
 if ! command -v ffmpeg &> /dev/null; then
@@ -28,7 +28,7 @@ if ! command -v ffmpeg &> /dev/null; then
 fi
 
 # Install Python dependencies
-echo "📦 Installing Python dependencies..."
+echo "Installing Python dependencies..."
 if command -v pip3 &> /dev/null; then
     pip3 install -r requirements.txt
 else
