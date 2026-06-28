@@ -9,7 +9,7 @@ package-mode = false
 [tool.poetry.dependencies]
 python = "^3.10"
 # Core ML dependencies with stable versions
-transformers = "4.47.0"  # Specific stable version
+transformers = "4.48.0"  # Specific stable version
 tokenizers = "0.21.0"  # Specific compatible version  
 accelerate = "^1.0.0"
 torch = "^2.4.0"
